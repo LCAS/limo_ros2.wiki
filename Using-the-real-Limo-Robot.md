@@ -2,8 +2,7 @@ This is the getting started guide to help you start using the real Limo robot.
 
 # 0. Get to know your Limo
 
-Check the [manufacturer's webpage](https://global.agilex.ai/products/limo) and read Sections 1.1-1.6 of the [manual](https://github.com/agilexrobotics/limo-doc/blob/master/Limo%20user%20manual(EN).md) whilst inspecting the real robot and its components.
-(Unfortunately the app suggested in [Section 1.8](https://github.com/agilexrobotics/limo-doc/blob/master/Limo%20user%20manual(EN).md#18-instructions-on-operation) of the manual does not exist in UK app stores.)
+You should read Sections 1.1-1.6 of the [manual](https://github.com/agilexrobotics/limo-doc/blob/master/Limo%20user%20manual(EN).md) whilst inspecting the real robot and its components.
 
 When you are using the Limo robot you should make sure that you have read, understand and are following the [risk assessment (intranet link)](https://lncn.ac/limora). The high level overview of this is that you should check out the Limo before you use it, and take care not to drive it recklessly. You should not leave batteries charging unattended, and if you notice that the battery has been damaged, report this to a member of staff.
 
@@ -81,6 +80,8 @@ If these steps do not work for your research — please contact the technician w
 * Press the shutdown button on the back of the display
 * Wait until the screen is completely off, then...
 * Press and hold the power button for about 5 seconds (until it beeps) to turn the robot off again.
+* Disconnect the battery and remove it from the robot
+* Put everything away
 
 ## Zenoh Container
 
