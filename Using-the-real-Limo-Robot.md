@@ -1,8 +1,8 @@
 This is the getting started guide to help you start using the real Limo robot.
 
-# 0. Get to know your Limo
+# 1. Get to know your Limo
 
-You should read Sections 1.1-1.6 of the [manual](https://github.com/agilexrobotics/limo-doc/blob/master/Limo%20user%20manual(EN).md) whilst inspecting the real robot and its components.
+Read Sections 1.1-1.6 of the [manual](https://github.com/agilexrobotics/limo-doc/blob/master/Limo%20user%20manual(EN).md) whilst inspecting the real robot and its components.
 
 When you are using the Limo robot you should make sure that you have read, understand and are following the [risk assessment (intranet link)](https://lncn.ac/limora). The high level overview of this is that you should check out the Limo before you use it, and take care not to drive it recklessly. You should not leave batteries charging unattended, and if you notice that the battery has been damaged, report this to a member of staff.
 
@@ -12,7 +12,7 @@ You may also want to stop the wheels, you do this by pressing the power button b
 
 The wheels can also be used in Ackerman mode, this is when the LEDs are green. However, if you want to change the wheel mode, you should return it to the orange mode when you have finished.
 
-# 1. Setting up your developer machine
+# 2. Setting up your developer machine
 
 In all teaching settings, you should ensure that you are using a Lab PC to connect to the Limo robots. This is because of network segmentation between the robots and eduroam. ****The robots are not connected to eduroam.****
 
@@ -44,7 +44,7 @@ When it is finished, it will look like this:
 
 If these steps do not work for your research — please contact the technician who is working through the deployment with you.
 
-# 2. Setting up your robot
+# 3. Setting up your robot
 
 ## Get your robot and check it out
 
@@ -106,7 +106,7 @@ Then you will see some text which shows the state of the container.
 - If the container is in a `error` state, ask for some help from the staff in the room. But, you may be able to resolve it by turning 'Zenoh Docker' off and then back on again.
 
 
-# 3. Connect your devcontainer to the robot using Zenoh
+# 4. Connect your devcontainer to the robot using Zenoh
 
 In your developer machine, go back to the devcontainer running in VSCode (the one you also run the simulation in).
 
@@ -120,7 +120,7 @@ You will need to open multiple terminals in VS Code. You can do this by pressing
 
 ![vscode_newsplitterm](https://github.com/user-attachments/assets/dc2965f5-e317-42f0-85bd-a006f004e829)
 
-# 4. Moving the robot around and getting some data back
+# 5. Moving the robot around and getting some data back
 
 ## Moving the robot
 
