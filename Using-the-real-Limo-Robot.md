@@ -163,7 +163,7 @@ You can now press the same button to open the sidebar to close it.
 
 Then go back to vscode, and in a clean terminal... Open rviz with the command:
 ```
-rviz2
+rviz2 -d /opt/ros/lcas/src/limo_ros2/src/limo_description/rviz/model_sensors_real.rviz
 ```
 
 Now it is open in the webpage. You should full screen the rviz window to make it easier to use.
