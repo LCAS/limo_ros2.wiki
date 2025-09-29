@@ -111,7 +111,7 @@ Then you will see some text which shows the state of the container.
 In your developer machine, go back to the devcontainer running in VSCode (the one you also run the simulation in).
 
 1. Make sure you are **not** running the simulation when connecting to the real robot! Stop it if you have to (`[Ctrl-c]`)
-1. start the bridge: `zenoh-bridge-ros2dds -e tcp/10.82.0.XXX:8888` (you need to add your robot's IP again here!) and keep it running
+1. start the bridge: `zenoh-bridge-ros2dds -e tcp/10.82.0.XXX:7447` (you need to add your robot's IP again here!) and keep it running
 1. run `ros2 topic list -v` in a different terminal (inside of vscode) and you should see all the robot topics. Check which topic names are different to the simulation and which are the same.
 
 To disconnect from the robot's ROS system, simply stop the `zenoh-bridge-ros2dds` process by pressing `[Ctrl-c]` in the terminal where it is running.
